@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LuckLick | First view</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-<link rel="stylesheet" href="hero.css">
-<script src="hero.js" defer>
+<link rel="stylesheet" href="assets/css/hero.css">
+<script src="assets/js/hero.js" defer>
 </script>
-</head>
+<script src="assets/js/cms-news.js" defer></script></head>
 <body>
 <button class="corner" id="menuButton" aria-label="メニューを開く" aria-expanded="false" aria-controls="globalMenu">
 <span class="menu-content">
@@ -24,7 +24,7 @@
 </span>
 </button>
 <a class="top-ribbon" id="topRibbon" href="#top" aria-label="トップへ戻る" aria-hidden="true" tabindex="-1">
-<img class="ribbon-logo" src="img/logo.png" alt="LuckLick" width="100" height="100">
+<img class="ribbon-logo" src="assets/img/logo.png" alt="LuckLick" width="100" height="100">
 </a>
 <div class="menu-overlay" id="menuOverlay">
 </div>
@@ -40,19 +40,19 @@
 </a>
 </li>
 <li>
-<a href="register.html">
+<a href="account/register.html">
 <span>はじめての方へ</span>
 <small>FIRST VISIT</small>
 </a>
 </li>
 <li>
-<a href="dogrun.html">
+<a href="services/dogrun.html">
 <span>ドッグラン</span>
 <small>DOG RUN</small>
 </a>
 </li>
 <li>
-<a href="cafe.html">
+<a href="services/cafe.html">
 <span>カフェ</span>
 <small>CAFE</small>
 </a>
@@ -70,12 +70,12 @@
 </a>
 </li>
 <li>
-<a href="mypage.html">
+<a href="account/mypage.html">
 <span>マイページ</span>
 <small>MY PAGE</small>
 </a>
 </li>
-<li><a href="news.html"><span>お知らせ・ブログ</span><small>NEWS &amp; BLOG</small></a></li></ul>
+<li><a href="news/index.html"><span>お知らせ・ブログ</span><small>NEWS &amp; BLOG</small></a></li></ul>
 </div>
 </nav>
 <main>
@@ -104,7 +104,7 @@
 <em>New Info</em>
 <div>
 <small>INFORMATION</small>
-<p>LuckLickへようこそ！ <span>↗</span>
+<p><a id="heroNewsLink" href="news/index.html">お知らせ一覧へ <span>↗</span></a>
 </p>
 </div>
 </div>
@@ -113,8 +113,8 @@
 </section>
 <section class="about-section" id="about">
 <picture class="about-photo about-photo-left">
-<source media="(max-width: 700px)" srcset="img/about_U.png">
-<img src="img/about_L.png" alt="LuckLickで過ごすわんちゃん">
+<source media="(max-width: 700px)" srcset="assets/img/about_U.png">
+<img src="assets/img/about_L.png" alt="LuckLickで過ごすわんちゃん">
 </picture>
 <div class="about-content">
 <span class="about-label">WELCOME TO LUCKLICK</span>
@@ -129,8 +129,8 @@
 <p class="about-message">Happy dogs, Happy days!</p>
 </div>
 <picture class="about-photo about-photo-right">
-<source media="(max-width: 700px)" srcset="img/about_D.png">
-<img src="img/about_R.png" alt="愛犬と一緒に過ごすひととき">
+<source media="(max-width: 700px)" srcset="assets/img/about_D.png">
+<img src="assets/img/about_R.png" alt="愛犬と一緒に過ごすひととき">
 </picture>
 </section>
 <section class="today-section" id="today">
@@ -173,9 +173,9 @@
 <p class="dogrun-updated" id="dogrunUpdated">更新時刻不明</p>
 <p class="dogrun-note">※ ご来店時には利用状況が変動している場合がございます。</p>
 <div class="today-links">
-<a href="dogrun.html" class="today-link"><span class="today-link-label"><i class="fa-solid fa-yen-sign" aria-hidden="true"></i><span>料金・利用案内</span></span><span aria-hidden="true">→</span>
+<a href="services/dogrun.html" class="today-link"><span class="today-link-label"><i class="fa-solid fa-yen-sign" aria-hidden="true"></i><span>料金・利用案内</span></span><span aria-hidden="true">→</span>
 </a>
-<a href="register.html" class="today-link today-link-primary"><span class="today-link-label"><svg class="beginner-icon" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 8L4 1Q1 -1 1 4V18Q1 21 4 23L12 29Z" fill="#FFD83D"/><path d="M12 8L20 1Q23 -1 23 4V18Q23 21 20 23L12 29Z" fill="#32976B"/><path d="M12 8L4 1Q1 -1 1 4V18Q1 21 4 23L12 29L20 23Q23 21 23 18V4Q23 -1 20 1Z" stroke="#5C4843" fill="none"/></svg><span>初めての方へ</span></span><span aria-hidden="true">→</span>
+<a href="account/register.html" class="today-link today-link-primary"><span class="today-link-label"><svg class="beginner-icon" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 8L4 1Q1 -1 1 4V18Q1 21 4 23L12 29Z" fill="#FFD83D"/><path d="M12 8L20 1Q23 -1 23 4V18Q23 21 20 23L12 29Z" fill="#32976B"/><path d="M12 8L4 1Q1 -1 1 4V18Q1 21 4 23L12 29L20 23Q23 21 23 18V4Q23 -1 20 1Z" stroke="#5C4843" fill="none"/></svg><span>初めての方へ</span></span><span aria-hidden="true">→</span>
 </a>
 </div>
 </div>
@@ -190,22 +190,17 @@
         <h2 id="newsTitle">News &amp; Blog.</h2>
         <p>お知らせ・ブログ</p>
       </div>
-      <a class="news-all" href="news.html">一覧を見る <span aria-hidden="true">→</span></a>
+      <a class="news-all" href="news/index.html">一覧を見る <span aria-hidden="true">→</span></a>
     </div>
-    <ul class="news-list">
-      <li><a href="news-detail.html?id=2026-11-28"><time datetime="2026-11-28">2026.11.28</time><span class="news-category" data-kind="info">お知らせ</span><span class="news-entry-title">12月の営業日について</span><span class="news-arrow" aria-hidden="true">→</span></a></li>
-      <li><a href="news-detail.html?id=2026-11-25"><time datetime="2026-11-25">2026.11.25</time><span class="news-category" data-kind="event">イベント</span><span class="news-entry-title">クリスマスイベント開催のお知らせ</span><span class="news-arrow" aria-hidden="true">→</span></a></li>
-      <li><a href="news-detail.html?id=2026-11-20"><time datetime="2026-11-20">2026.11.20</time><span class="news-category" data-kind="blog">ブログ</span><span class="news-entry-title">今日のLuckLickのわんちゃんたち</span><span class="news-arrow" aria-hidden="true">→</span></a></li>
-      <li><a href="news-detail.html?id=2026-11-15"><time datetime="2026-11-15">2026.11.15</time><span class="news-category" data-kind="info">お知らせ</span><span class="news-entry-title">冬季のドッグランご利用について</span><span class="news-arrow" aria-hidden="true">→</span></a></li>
-    </ul>
-    <p class="news-demo">※ 掲載内容はレイアウト確認用の仮データです。</p>
+    <ul class="news-list"><li>記事を読み込み中…</li></ul>
+    
   </div>
 </section>
 <section class="photo-gallery" aria-label="LuckLick フォトギャラリー">
 <button class="gallery-toggle" type="button" aria-pressed="false">一時停止</button>
-<div class="gallery-track"><div class="gallery-group"><img src="img/01.png" alt="" width="600" height="360"><img src="img/02.png" alt="" width="600" height="360"><img src="img/03.png" alt="" width="600" height="360"><img src="img/04.png" alt="" width="600" height="360"><img src="img/05.png" alt="" width="600" height="360"></div><div class="gallery-group" aria-hidden="true"><img src="img/01.png" alt="" width="600" height="360"><img src="img/02.png" alt="" width="600" height="360"><img src="img/03.png" alt="" width="600" height="360"><img src="img/04.png" alt="" width="600" height="360"><img src="img/05.png" alt="" width="600" height="360"></div></div>
+<div class="gallery-track"><div class="gallery-group"><img src="assets/img/01.png" alt="" width="600" height="360"><img src="assets/img/02.png" alt="" width="600" height="360"><img src="assets/img/03.png" alt="" width="600" height="360"><img src="assets/img/04.png" alt="" width="600" height="360"><img src="assets/img/05.png" alt="" width="600" height="360"></div><div class="gallery-group" aria-hidden="true"><img src="assets/img/01.png" alt="" width="600" height="360"><img src="assets/img/02.png" alt="" width="600" height="360"><img src="assets/img/03.png" alt="" width="600" height="360"><img src="assets/img/04.png" alt="" width="600" height="360"><img src="assets/img/05.png" alt="" width="600" height="360"></div></div>
 </section>
-<section class="service-section" id="services"><div class="service-inner"><header class="service-header"><span class="today-label">PLAY, RELAX &amp; CARE</span><h2>Our Services.</h2><p>愛犬との毎日を、もっと豊かに。</p></header><div class="service-grid"><a class="service-card" href="dogrun.html"><div class="service-photo"><img src="img/01.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">01</span><span class="service-en">DOG RUN</span><h3>ドッグラン</h3><p>室内・屋上で、思いきり遊ぼう。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="cafe.html"><div class="service-photo"><img src="img/02.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">02</span><span class="service-en">CAFE</span><h3>カフェ</h3><p>愛犬と一緒に、ほっとひと息。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="dayservice.html"><div class="service-photo"><img src="img/03.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">03</span><span class="service-en">DAY SERVICE</span><h3>デイサービス</h3><p>愛犬の毎日をサポート。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="selfshampoo.html"><div class="service-photo"><img src="img/04.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">04</span><span class="service-en">SELF SHAMPOO</span><h3>セルフシャンプー</h3><p>ご自身の手で、きれいに。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="oxygencabin.html"><div class="service-photo"><img src="img/05.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">05</span><span class="service-en">OXYGEN CABIN</span><h3>酸素キャビン</h3><p>心とからだのリフレッシュに。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="dogscan.html"><div class="service-photo"><img src="img/03.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">06</span><span class="service-en">DOG-SCAN</span><h3>Dog-Scan</h3><p>愛犬の健康を知るきっかけに。</p><span class="service-arrow" aria-hidden="true">→</span></div></a></div></div></section>
+<section class="service-section" id="services"><div class="service-inner"><header class="service-header"><span class="today-label">PLAY, RELAX &amp; CARE</span><h2>Our Services.</h2><p>愛犬との毎日を、もっと豊かに。</p></header><div class="service-grid"><a class="service-card" href="services/dogrun.html"><div class="service-photo"><img src="assets/img/01.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">01</span><span class="service-en">DOG RUN</span><h3>ドッグラン</h3><p>室内・屋上で、思いきり遊ぼう。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="services/cafe.html"><div class="service-photo"><img src="assets/img/02.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">02</span><span class="service-en">CAFE</span><h3>カフェ</h3><p>愛犬と一緒に、ほっとひと息。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="services/dayservice.html"><div class="service-photo"><img src="assets/img/03.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">03</span><span class="service-en">DAY SERVICE</span><h3>デイサービス</h3><p>愛犬の毎日をサポート。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="services/selfshampoo.html"><div class="service-photo"><img src="assets/img/04.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">04</span><span class="service-en">SELF SHAMPOO</span><h3>セルフシャンプー</h3><p>ご自身の手で、きれいに。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="services/oxygencabin.html"><div class="service-photo"><img src="assets/img/05.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">05</span><span class="service-en">OXYGEN CABIN</span><h3>酸素キャビン</h3><p>心とからだのリフレッシュに。</p><span class="service-arrow" aria-hidden="true">→</span></div></a><a class="service-card" href="services/dogscan.html"><div class="service-photo"><img src="assets/img/03.png" alt="" loading="lazy"></div><div class="service-copy"><span class="service-number">06</span><span class="service-en">DOG-SCAN</span><h3>Dog-Scan</h3><p>愛犬の健康を知るきっかけに。</p><span class="service-arrow" aria-hidden="true">→</span></div></a></div></div></section>
 <section class="placeholder events" id="events"><div><h2>Events.</h2><p>イベント詳細（仮セクション）</p><div id="eventDetails"></div></div></section>
 <section class="placeholder wellness" id="wellness">
 <div>

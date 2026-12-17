@@ -3,3 +3,5 @@
 node_modules/
 source-full.txt
 microCMS-setup.md
+_site/
+__pycache__/

@@ -18,15 +18,10 @@
 </div>
 <nav class="global-menu" id="globalMenu" inert aria-label="グローバルメニュー">
 <div class="nav-inner">
-<div class="nav-logo">LuckLick</div>
+<a class="nav-logo" href="../index.html" aria-label="LuckLick トップページ"><img src="../assets/img/loading/luck.png" alt="" width="147" height="54"><img src="../assets/img/loading/paw.png" alt="" width="63" height="54"><img src="../assets/img/loading/lick.png" alt="" width="125" height="54"></a>
 <p>愛犬とご家族のココロもからだも健やかに。</p>
 <ul class="nav-list">
-<li>
-<a href="../index.html">
-<span>トップページ</span>
-<small>HOME</small>
-</a>
-</li>
+
 <li>
 <a href="../account/register.html">
 <span>はじめての方へ</span>
@@ -45,12 +40,13 @@
 <small>CAFE</small>
 </a>
 </li>
-<li>
-<a href="../index.html#wellness">
-<span>健康・ケア</span>
-<small>WELLNESS</small>
-</a>
-</li>
+<li class="nav-service-item"><details class="nav-services"><summary><span>サービス</span><small>SERVICES</small></summary>
+<ul class="nav-sublist">
+<li><a href="../services/dayservice.html"><span>デイサービス</span><small>DAY SERVICE</small></a></li>
+<li><a href="../services/selfshampoo.html"><span>セルフシャンプー</span><small>SELF SHAMPOO</small></a></li>
+<li><a href="../services/oxygencabin.html"><span>酸素キャビン</span><small>OXYGEN CABIN</small></a></li>
+<li><a href="../services/dogscan.html"><span>Dog-Scan</span><small>DOG-SCAN</small></a></li>
+</ul></details></li>
 <li>
 <a href="../index.html#access">
 <span>店舗情報・アクセス</span>
@@ -63,7 +59,7 @@
 <small>MY PAGE</small>
 </a>
 </li>
-<li><a href="index.html"><span>お知らせ・ブログ</span><small>NEWS &amp; BLOG</small></a></li></ul>
+<li><a href="../services/membership.html"><span>メンバー制度</span><small>MEMBERSHIP</small></a></li><li><a href="index.html"><span>お知らせ・ブログ</span><small>NEWS &amp; BLOG</small></a></li></ul>
 </div>
 </nav>
 <main><header class="sub-hero"><span>WHAT'S NEW</span><h1>News &amp; Blog.</h1><p>お知らせ・ブログ</p></header><div class="archive-inner"><nav class="crumb" aria-label="パンくず"><a href="../index.html">TOP</a> / News &amp; Blog</nav><div class="archive-filters" aria-label="カテゴリ絞り込み"><button type="button" data-filter="all" aria-pressed="true">すべて</button><button type="button" data-filter="info" aria-pressed="false">お知らせ</button><button type="button" data-filter="event" aria-pressed="false">イベント</button><button type="button" data-filter="blog" aria-pressed="false">ブログ</button></div><p id="resultCount" aria-live="polite">読み込み中…</p><ul class="news-list" id="archiveList"><li>記事を読み込み中…</li></ul><nav class="pagination" aria-label="ページ"><button type="button" id="prevPage">←</button><span id="pageNumber"></span><button type="button" id="nextPage">→</button></nav></div></main><footer class="footer">LuckLick<br>

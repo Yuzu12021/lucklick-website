@@ -22,7 +22,8 @@ function updateRibbon(){const show=stage.getBoundingClientRect().bottom<=0;topRi
 let ticking=false;function scheduleRibbon(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{updateRibbon();ticking=false})}
 window.addEventListener('scroll',scheduleRibbon,{passive:true});window.addEventListener('resize',scheduleRibbon);window.addEventListener('pageshow',updateRibbon);updateRibbon();
 // Today's LuckLick: demo data, replace with live data later.
-const pawSVG=document.querySelector('.brand svg').outerHTML;
+// The meter icon is independent of the hero wordmark.
+const pawSVG='<svg viewBox="0 0 80 65" aria-hidden="true"><g fill="currentColor"><ellipse cx="13" cy="25" rx="9" ry="12" transform="rotate(-25 13 25)"/><ellipse cx="31" cy="13" rx="9" ry="12"/><ellipse cx="50" cy="13" rx="9" ry="12"/><ellipse cx="67" cy="25" rx="9" ry="12" transform="rotate(25 67 25)"/><path d="M40 30C25 30 12 47 18 56S34 58 40 55 56 65 62 56 55 30 40 30Z"/></g></svg>';
 // Japanese public holidays for 2026–2027 (including substitute holidays).
 // Extend this list or replace with an official calendar feed before later years.
 const holidays = new Set([

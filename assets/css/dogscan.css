@@ -1,0 +1,98 @@
+/* Dog-Scan — shared service header, hero dimensions, and footer */
+.dogscan-page{--service-color:#849985;--service-deep:#465d49;--service-light:#e8efe5;--service-line:#d4dfd1;--dr-orange:var(--service-color);--dr-deep:var(--service-deep);--dr-peach:var(--service-light);--dr-line:var(--service-line)}
+.dogscan-page .ds-hero{background:#52664f}
+.dogscan-page .ds-hero .dr-hero-photo{object-position:62% 52%}
+.dogscan-page .ds-hero .dr-hero-shade{background:linear-gradient(90deg,#241f18c9,#302b2160 55%,#302b2109 90%)}
+.ds-photo-note{position:absolute;right:15px;bottom:42px;z-index:2;background:#302b21c9;color:#fff;padding:3px 7px;font-size:10px}
+.ds-intro{padding-top:22px}
+.ds-heading{border-left:4px solid var(--service-color);padding-left:15px;margin-bottom:18px}
+.ds-heading h2{font-size:clamp(25px,3.4vw,36px);line-height:1.4;margin-top:3px}
+.ds-intro>p,.ds-photo-copy p,.ds-availability p{font-size:15px;line-height:1.85}
+.ds-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--service-light);border-block:1px solid var(--service-line);text-align:center;padding:17px 0;margin:21px 0 13px}
+.ds-highlights>div{padding:0 5px;min-width:0}
+.ds-highlights>div+div{border-left:1px solid var(--service-line)}
+.ds-highlights strong,.ds-highlights span{display:block}
+.ds-highlights strong{font-size:clamp(15px,2vw,22px);line-height:1.4;color:var(--service-deep)}
+.ds-highlights span{font-size:12px;margin-top:5px}
+.ds-intro>.ds-note,.ds-note{font-size:12px;line-height:1.75;color:#625953;margin-top:12px}
+.dogscan-page .dr-shortcuts a{background:var(--service-light)}
+.dogscan-page .dr-shortcuts a:hover{background:var(--service-line)}
+.ds-photo-copy{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:center}
+.ds-photo{position:relative;aspect-ratio:2/1;overflow:hidden;margin:0;background:var(--service-light)}
+.ds-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.ds-photo figcaption{position:absolute;right:0;bottom:0;color:#fff;background:#302b21c9;padding:2px 6px;font-size:10px;line-height:1.5}
+.ds-photo-copy h3,.ds-step-copy h3,.ds-availability h3{font-size:19px;color:var(--service-deep);line-height:1.5;margin-bottom:7px}
+.ds-benefits{list-style:none;padding:0;margin:12px 0 0}
+.ds-benefits li{border-bottom:1px solid var(--service-line);padding:8px 0;font-weight:700;font-size:14px}
+.ds-benefits li:before{content:"✓";color:var(--service-deep);margin-right:9px}
+.ds-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.ds-flow article{background:var(--dr-white);border-bottom:1px solid var(--service-line);min-width:0}
+.ds-step-copy{padding:15px;border-top:3px solid var(--service-color)}
+.ds-step{display:block;color:var(--service-deep);font:800 20px/1.3 Nunito,Arial,sans-serif;margin-bottom:8px}
+.ds-step-copy p,.ds-caution p{font-size:14px;line-height:1.8}
+.ds-flow-end{display:flex;align-items:center;background:var(--service-light)!important;border-top:3px solid var(--service-color)}
+.ds-flow-end .ds-step-copy{border-top:0}
+.ds-price-layout{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:15px}
+.ds-price-box{border:1px solid var(--service-line);background:var(--dr-white);overflow:hidden;border-radius:8px}
+.ds-price-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
+.ds-price-table th,.ds-price-table td{padding:13px 9px;border-bottom:1px solid var(--service-line);vertical-align:middle}
+.ds-price-table th:first-child{width:43%;text-align:left}
+.ds-price-table thead th{background:#f0e8de;text-align:right;font-size:13px}
+.ds-price-table thead th:last-child,.ds-price-table td:last-child{background:var(--service-light);color:var(--service-deep)}
+.ds-price-table tbody th{font-weight:800;line-height:1.5;overflow-wrap:anywhere}
+.ds-price-table tbody th small{display:block;font-weight:400;font-size:11px;margin:3px 0}
+.ds-price-table td{text-align:right;font:800 clamp(16px,2.1vw,25px)/1.3 Nunito,Arial,sans-serif;white-space:nowrap}
+.ds-tax{font-size:11px;color:#625953;text-align:right;padding:7px 10px}
+.dogscan-page .dr-membership{background:var(--service-light);border-color:var(--service-line)}
+.ds-availability{border-left:3px solid var(--service-color);background:var(--service-light);padding:20px}
+.ds-text-link{display:block;width:fit-content;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:var(--service-deep);font-size:14px;margin-top:12px}
+.ds-faq{display:grid;gap:9px;margin-top:17px}
+.dogscan-page .dr-details{border-radius:5px}
+.dogscan-page .dr-details summary,.dogscan-page .dr-details[open] summary,.dogscan-page .dr-details[data-dr-motion="closing"] summary{background:var(--service-light)}
+.ds-caution{margin-top:22px;padding:18px 16px;background:#f6efe8;border-left:3px solid #8b776a}
+.ds-caution h3{font-size:16px;margin-bottom:8px}
+.ds-caution a{display:inline-block;text-decoration:underline;text-underline-offset:3px;font-size:12px;margin-top:10px}
+.ds-contact{background:var(--service-light);padding:26px 18px;text-align:center;margin-top:50px}
+.ds-contact h2{font-size:24px;line-height:1.4;margin-bottom:9px}
+.ds-contact p{font-size:14px}
+.ds-contact .ds-text-link{margin:12px auto 0}
+.ds-button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;max-width:390px;margin:17px auto 0;background:#ffe2cf;color:#5c4843;border:1px solid #ef7d44;border-radius:6px;font-size:17px;font-weight:800}
+.ds-button:hover{background:#ffd2b8}
+.ds-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:700px){
+ .dogscan-page .ds-hero .dr-hero-photo{object-position:65% 50%}
+ .dogscan-page .ds-hero .dr-hero-shade{background:linear-gradient(0deg,#241f18dc,#302b214d 48%,transparent 83%)}
+ .ds-photo-note{top:12px;left:12px;right:auto;bottom:auto;font-size:9px}
+ .ds-intro{padding-top:16px}
+ .ds-heading{border-left-width:3px;padding-left:10px;margin-bottom:14px}
+ .ds-heading h2{font-size:25px}
+ .ds-intro>p,.ds-photo-copy p,.ds-availability p{font-size:14px}
+ .ds-highlights{padding:12px 0}
+ .ds-highlights strong{font-size:14px}
+ .ds-highlights span{font-size:10px}
+ .ds-photo-copy,.ds-price-layout{grid-template-columns:1fr;gap:13px}
+ .ds-photo-copy h3,.ds-step-copy h3,.ds-availability h3{font-size:17px}
+ .ds-flow{grid-template-columns:1fr;gap:11px}
+ .ds-step-copy{padding:13px}
+ .ds-step-copy p,.ds-caution p{font-size:13px}
+ .ds-price-table th,.ds-price-table td{padding:12px 6px}
+ .ds-price-table th:first-child{width:42%}
+ .ds-price-table tbody th{font-size:12px}
+ .ds-price-table tbody th small{font-size:10px}
+ .ds-price-table td{font-size:16px}
+ .ds-price-table thead th{font-size:11px}
+ .ds-contact{margin-top:40px;padding:22px 14px}
+ .ds-contact h2{font-size:21px}
+}
+@media(max-width:350px){
+ .ds-highlights strong{font-size:12px}.ds-highlights span{font-size:9px}
+ .ds-price-table th,.ds-price-table td{padding-inline:4px}.ds-price-table td{font-size:14px}
+}
+/* Two illustrated steps and a compact closing step, rather than an empty photo slot. */
+@media(min-width:701px){
+ .ds-flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ds-flow-end{grid-column:1/-1}
+ .ds-flow-end .ds-step-copy{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:start}
+ .ds-flow-end .ds-step{grid-row:1/3;margin:0}
+ .ds-flow-end .ds-step-copy p{grid-column:2}
+}

@@ -192,3 +192,149 @@
  .cf-season{padding:14px 12px}
  .cf-season .cf-flavor-name{font-size:18px}
 }
+
+/* v14.1: v13.2 layout restored; photo menu only uses v14 styling. */
+.cf-v14-menu{--cf-line:#cdb9aa;--cf-accent:#a64217;--cf-soft:#fce9d6}
+.cf-v14-menu .cf-category+.cf-category{margin-top:46px;padding-top:23px;border-top:1px solid var(--cf-line)}
+.cf-v14-menu .cf-category-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}
+.cf-v14-menu .cf-category-heading h3{font:700 clamp(23px,3vw,32px)/1.25 Georgia,"Times New Roman",serif}
+.cf-v14-menu .cf-category-heading h3 span{display:block;font:700 12px/1.5 "Noto Sans JP",sans-serif;margin-top:4px}
+.cf-v14-menu .cf-category-heading strong,.cf-v14-menu .cf-product-title strong{font-size:20px;font-weight:800;white-space:nowrap}
+.cf-v14-menu .cf-pasta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cf-v14-menu .cf-dish,.cf-v14-menu .cf-photo{margin:0;min-width:0}
+.cf-v14-menu .cf-photo{aspect-ratio:1/1;border-radius:5px}
+.cf-v14-menu .cf-dish img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#e5d6c6;border-radius:5px}
+.cf-v14-menu .cf-dish figcaption{font-size:15px;font-weight:700;padding-top:7px;text-align:center}
+.cf-v14-menu .cf-discount{text-align:center;background:var(--cf-soft);padding:13px 10px;margin-top:18px}
+.cf-v14-menu .cf-discount strong{display:block;font-size:17px;color:var(--cf-accent)}
+.cf-v14-menu .cf-discount span{font-size:12px}
+.cf-v14-menu .cf-split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.cf-v14-menu .cf-flat-list{margin:0;padding:0;list-style:none}
+.cf-v14-menu .cf-flat-list li{padding:15px 0;border-bottom:1px solid var(--cf-line);font-weight:700;font-size:16px}
+.cf-v14-menu .cf-price-list,.cf-chiffon .cf-price-list{margin-top:10px!important}
+.cf-v14-menu .cf-price-list>div,.cf-chiffon .cf-price-list>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--dr-line)}
+.cf-v14-menu .cf-price-list dt,.cf-chiffon .cf-price-list dt{font-size:14px;font-weight:700;min-width:0}
+.cf-v14-menu .cf-price-list dd,.cf-chiffon .cf-price-list dd{font-size:17px;font-weight:800;white-space:nowrap}
+.cf-v14-menu .cf-note{font-size:12px!important;line-height:1.8;color:#735e50;margin-top:13px!important}
+.cf-v14-menu .cf-drink-group{padding:0 0 14px;margin-bottom:13px;border-bottom:1px solid var(--cf-line)}
+.cf-v14-menu .cf-drink-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.cf-v14-menu .cf-drink-heading h4{font:700 21px/1.4 Georgia,serif;margin:0}
+.cf-v14-menu .cf-drink-heading strong{font-size:16px}
+.cf-v14-menu .cf-drink-group ul{margin:7px 0 0;list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:2px 0;font-size:14px}
+.cf-v14-menu .cf-drinks .cf-price-list{margin-top:0!important}
+.cf-v14-menu .cf-dogs{margin-top:40px;padding-top:24px;border-top:1px solid var(--cf-line)}
+.cf-v14-menu .cf-dog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.cf-v14-menu .cf-product-title{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:9px 0 5px}
+.cf-v14-menu .cf-product-title h3{font-size:20px;line-height:1.5}
+.cf-v14-menu .cf-details{margin-top:12px;border:0;border-bottom:1px solid var(--cf-line);border-radius:0;background:transparent}
+.cf-v14-menu .cf-details summary{padding-left:0;font-size:14px;min-height:46px}
+.cf-v14-menu .cf-details[open] summary{background:var(--cf-soft);padding-left:10px}
+.cf-v14-menu .cf-details .dr-details-body{background:#fffdf9;font-size:13px}
+.cf-v14-menu .cf-ingredients summary:after{content:"+";transform:none;border:0;font-size:21px;width:auto;height:auto;line-height:1;top:14px;right:12px}
+.cf-v14-menu .cf-ingredients[open] summary:after{content:"−";transform:none;top:14px}
+.cf-v14-menu .cf-ingredients[data-dr-motion="closing"] summary:after{content:"+";transform:none;top:14px}
+@media(max-width:700px){
+ .cf-v14-menu .cf-category+.cf-category{margin-top:33px;padding-top:19px}
+ .cf-v14-menu .cf-category-heading{margin-bottom:10px}
+ .cf-v14-menu .cf-category-heading strong,.cf-v14-menu .cf-product-title strong{font-size:18px}
+ .cf-v14-menu .cf-pasta-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .cf-v14-menu .cf-pasta-grid .cf-dish:first-child{grid-column:1/-1}
+ .cf-v14-menu .cf-pasta-grid .cf-dish:first-child img{aspect-ratio:1.3}
+ .cf-v14-menu .cf-dish figcaption{font-size:14px;padding-top:4px}
+ .cf-v14-menu .cf-discount strong{font-size:15px}
+ .cf-v14-menu .cf-split,.cf-v14-menu .cf-dog-grid{grid-template-columns:1fr;gap:16px}
+ .cf-v14-menu .cf-flat-list{display:grid;gap:4px;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
+ .cf-v14-menu .cf-flat-list li{font-size:12px;line-height:1.5;padding:0 2px;border:0;overflow-wrap:anywhere}
+ .cf-v14-menu .cf-dog-grid{gap:23px}
+ .cf-v14-menu .cf-product-title h3{font-size:18px}
+ .cf-v14-menu .cf-price-list dt,.cf-chiffon .cf-price-list dt{font-size:13px}
+ .cf-v14-menu .cf-price-list dd,.cf-chiffon .cf-price-list dd{font-size:16px}
+}
+@media(max-width:350px){.cf-v14-menu .cf-category-heading h3{font-size:21px}.cf-v14-menu .cf-discount strong{font-size:14px}}
+
+/* v14.2: reduce visual weight, tidy menu lists and chiffon set. */
+.cf-v14-menu .cf-photo{aspect-ratio:2/1}
+.cf-v14-menu .cf-dish img{aspect-ratio:2/1}
+.cf-v14-menu .cf-soup-photo,.cf-v14-menu .cf-drink-photo{aspect-ratio:3/2}
+.cf-v14-menu .cf-soup-photo img,.cf-v14-menu .cf-drink-photo img{object-position:center 55%}
+.cf-v14-menu .cf-dog-photo img{object-position:center 51%}
+.cf-v14-menu .cf-drink-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cf-v14-menu .cf-drink-group{min-width:0;margin-bottom:13px;padding-bottom:12px}
+.cf-v14-menu .cf-drink-heading{align-items:baseline;flex-wrap:wrap;gap:2px 8px}
+.cf-v14-menu .cf-drink-heading strong{white-space:nowrap;font-size:13px}
+.cf-v14-menu .cf-drink-group ul{display:grid;grid-template-columns:1fr;gap:5px;margin:9px 0 0;padding:0;list-style:none;font-size:14px}
+.cf-v14-menu .cf-drink-group li{position:relative;padding-left:12px;line-height:1.55;min-width:0}
+.cf-v14-menu .cf-drink-group li::before{content:"";position:absolute;left:1px;top:.68em;width:4px;height:4px;border-radius:50%;background:var(--dr-orange)}
+.cf-v14-menu .cf-drink-group li+li::before{content:""}
+.cf-v14-menu .cf-flat-list li{overflow-wrap:normal;word-break:normal;text-align:left}
+.cf-v14-menu .cf-product-title{align-items:baseline}
+.cf-v14-menu .cf-product-title h3{overflow-wrap:normal;word-break:normal;min-width:0}
+.cf-chiffon-photo{aspect-ratio:3/2;border-radius:0}
+.cf-chiffon-photo img{object-position:center 52%}
+.cf-chiffon-copy .cf-partner-link{display:inline-flex;align-items:center;gap:8px;margin-top:9px;font-size:13px;color:var(--dr-deep);text-decoration:underline;text-underline-offset:3px;min-height:30px}
+.cf-set-drinks{margin-top:13px;padding:14px 15px;background:#fffaf5;border-left:2px solid var(--dr-orange)}
+.cf-set-drinks h4{margin:0 0 8px;font-size:13px;line-height:1.5;font-weight:750}
+.cf-set-drinks ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px;font-size:12px;line-height:1.6}
+.cf-set-drinks li{position:relative;padding-left:10px;min-width:0}
+.cf-set-drinks li::before{content:"";position:absolute;left:0;top:.72em;width:4px;height:4px;border-radius:50%;background:var(--dr-orange)}
+.cf-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:700px){
+  .cf-v14-menu .cf-pasta-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .cf-v14-menu .cf-pasta-grid .cf-dish:first-child img{aspect-ratio:2/1}
+  .cf-v14-menu .cf-pasta-grid .cf-dish:not(:first-child) img{aspect-ratio:2/1}
+  .cf-v14-menu .cf-flat-list{display:grid;grid-template-columns:1fr;gap:0;text-align:left}
+  .cf-v14-menu .cf-flat-list li{font-size:14px;padding:9px 2px;border-bottom:1px solid var(--dr-line);overflow-wrap:normal}
+  .cf-v14-menu .cf-drink-columns{gap:12px}
+  .cf-v14-menu .cf-drink-group ul{font-size:13px;gap:5px}
+  .cf-v14-menu .cf-drink-heading h4{font-size:19px}
+  .cf-v14-menu .cf-drink-heading strong{font-size:12px}
+  .cf-chiffon-photo{aspect-ratio:3/2}
+  .cf-set-drinks{padding:12px 10px}
+}
+@media(max-width:350px){
+  .cf-v14-menu .cf-drink-columns{gap:9px}
+  .cf-v14-menu .cf-drink-group ul{font-size:12px}
+  .cf-v14-menu .cf-drink-group li{padding-left:10px}
+  .cf-set-drinks ul{grid-template-columns:1fr}
+}
+
+/* v14.3: one common drink price, stable accordion headers and seating counts. */
+.cf-v14-menu .cf-drink-common-price{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:0 0 8px;margin:0 0 10px;border-bottom:1px solid var(--cf-line);font-size:13px;font-weight:700}
+.cf-v14-menu .cf-drink-common-price strong{font-size:17px;white-space:nowrap}
+.cf-v14-menu .cf-ingredients summary,
+.cf-v14-menu .cf-ingredients[open] summary,
+.cf-v14-menu .cf-ingredients[data-dr-motion="closing"] summary{
+  display:block;
+  box-sizing:border-box;
+  position:relative;
+  min-height:46px;
+  padding:12px 40px 12px 12px;
+  line-height:22px;
+  background:var(--cf-soft);
+}
+.cf-v14-menu .cf-ingredients summary::after,
+.cf-v14-menu .cf-ingredients[open] summary::after,
+.cf-v14-menu .cf-ingredients[data-dr-motion="closing"] summary::after{
+  top:50%;
+  right:12px;
+  width:18px;
+  height:22px;
+  line-height:22px;
+  text-align:center;
+  transform:translateY(-50%);
+  transition:none;
+}
+.cf-seat-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 6px}
+.cf-seat-heading h3{margin-bottom:0}
+.cf-seat-heading span{font-size:14px;font-weight:700;color:var(--dr-deep);white-space:nowrap}
+.cf-partner-detail .cf-partner-link{margin-top:12px}
+
+/* v15: Today's Chiffon Cake – CMS-driven seasonal flavors. */
+.cf-season .cf-flavor-list{display:grid;gap:0;margin:10px 0 6px;border-top:1px solid #eadbd0}
+.cf-season .cf-flavor-row{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid #eadbd0}
+.cf-season .cf-flavor-row[hidden],.cf-season small[hidden],.cf-season p[hidden]{display:none!important}
+.cf-season .cf-flavor-kind{display:inline-block;font-size:12px;font-weight:700;color:#a64217;line-height:1.5}
+.cf-season .cf-flavor-row strong,.cf-season .cf-flavor-row li{font-size:17px;font-weight:700;line-height:1.5;overflow-wrap:anywhere}
+.cf-season .cf-flavor-row ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.cf-season #chiffonUpdated{margin-top:6px;color:#705b4f;font-size:11px}
+@media(max-width:350px){.cf-season .cf-flavor-row{grid-template-columns:66px minmax(0,1fr);gap:8px}.cf-season .cf-flavor-row strong,.cf-season .cf-flavor-row li{font-size:16px}}

@@ -1,0 +1,135 @@
+/* Oxygen Cabin — independent service palette, shared header and footer */
+.oxygen-page{
+  --service-color:#7589b2;
+  --service-deep:#495e88;
+  --service-light:#ebeff7;
+  --service-line:#d8e0ee;
+  --dr-orange:var(--service-color);
+  --dr-deep:var(--service-deep);
+  --dr-peach:var(--service-light);
+  --dr-line:var(--service-line)
+}
+.oxygen-page .oc-hero{background:#62718a}
+.oxygen-page .oc-hero .dr-hero-photo{object-position:60% 50%}
+.oxygen-page .oc-hero .dr-hero-shade{background:linear-gradient(90deg,#26334cb8,#26334c66 50%,#26334c15)}
+.oc-photo-note{position:absolute;right:14px;bottom:39px;z-index:2;background:#26334cb9;color:white;padding:3px 7px;font-size:10px}
+.oc-intro{padding-top:24px}
+.oc-heading{border-left:4px solid var(--service-color);padding-left:14px;margin-bottom:18px}
+.oc-heading h2{font-size:clamp(25px,3.4vw,38px);line-height:1.45;margin-top:3px}
+.oc-note{font-size:12px;line-height:1.8;color:#665b57;margin-top:12px!important}
+.oc-intro>p,.oc-facility p,.oc-ways p,.oc-about>p,.oc-lead,.oc-contact p{font-size:15px;line-height:1.8}
+.oc-intro>.oc-note,.oc-about>.oc-note{font-size:12px}
+.oc-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--service-light);border-block:1px solid var(--service-line);padding:17px 0;margin-top:20px;text-align:center}
+.oc-highlights>div{padding:0 7px;min-width:0}
+.oc-highlights>div+div{border-left:1px solid var(--service-line)}
+.oc-highlights strong,.oc-highlights span{display:block}
+.oc-highlights strong{font-size:clamp(16px,2.2vw,23px);line-height:1.45;color:var(--service-deep)}
+.oc-highlights span{font-size:12px;margin-top:5px}
+.oxygen-page .dr-shortcuts a{background:var(--service-light)}
+.oxygen-page .dr-shortcuts a:hover{background:var(--service-line)}
+.oc-facility{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.oc-facility-copy h3{font-size:21px;color:var(--service-deep);margin-bottom:7px}
+.oc-feature-list{list-style:none;padding:0;margin:12px 0 0}
+.oc-feature-list li{display:flex;gap:10px;align-items:baseline;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--service-line)}
+.oc-feature-list strong{font-size:14px;color:var(--service-deep)}
+.oc-feature-list span{font-size:13px}
+.oc-ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.oc-ways>div,.oc-about{background:var(--service-light);padding:18px;border-left:3px solid var(--service-color)}
+.oc-ways h3{font-size:18px;color:var(--service-deep);margin-bottom:5px}
+.oxygen-page .dr-member-card,.oxygen-page .dr-membership{background:var(--service-light);border-color:var(--service-line)}
+.oxygen-page .dr-member-card header{background:var(--service-deep);color:white}
+.oxygen-page .dr-price-card:not(.dr-member-card) header{background:#f4eae0}
+.oc-text-link{display:inline-block;text-decoration:underline;text-underline-offset:3px;color:var(--service-deep);font-size:14px;font-weight:bold;margin-top:14px}
+.oc-list{margin:9px 0 0;padding-left:20px;line-height:1.75;font-size:14px}
+.oc-list li+li{margin-top:5px}
+.oc-safety-details,.oc-guide-grid{display:grid;gap:10px;margin-top:13px}
+.oc-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.oxygen-page .oc-details{border-radius:5px}
+.oxygen-page .oc-details summary,.oxygen-page .oc-details[open] summary,.oxygen-page .oc-details[data-dr-motion="closing"] summary{background:var(--service-light);min-height:49px;padding:13px 42px 13px 14px}
+.oxygen-page .oc-details summary:after,.oxygen-page .oc-details[open] summary:after,.oxygen-page .oc-details[data-dr-motion="closing"] summary:after{top:50%;transform:translateY(-65%) rotate(45deg)}
+.oxygen-page .oc-details[open] summary:after{transform:translateY(-35%) rotate(225deg)}
+.oxygen-page .oc-details[data-dr-motion="closing"] summary:after{transform:translateY(-65%) rotate(45deg)}
+.oc-details .dr-details-body>.oc-list{margin-top:7px}
+.oc-flow{list-style:none;counter-reset:steps;margin:0;padding:0}
+.oc-flow li{counter-increment:steps;position:relative;padding:14px 0 15px 49px;border-bottom:1px solid var(--service-line)}
+.oc-flow li:before{content:counter(steps);position:absolute;left:0;top:17px;display:grid;place-items:center;width:33px;height:33px;background:var(--service-light);border:1px solid var(--service-line);color:var(--service-deep);font-weight:bold;border-radius:50%}
+.oc-flow strong{font-size:16px;color:var(--service-deep)}
+.oc-flow p{font-size:14px;margin-top:3px}
+.oc-contact{background:var(--service-light);padding:25px 20px;text-align:center;margin-top:55px}
+.oc-contact h2{font-size:24px;margin-bottom:9px;line-height:1.4}
+.oc-button{display:flex;align-items:center;justify-content:center;gap:15px;max-width:390px;margin:17px auto 0;padding:12px 15px;min-height:48px;border-radius:6px;background:#ffe2cf;color:#5c4843;box-shadow:inset 0 0 0 1px #ef7d44;font-weight:800;font-size:17px}
+.oc-button:hover{background:#ffd2b8}
+@media(max-width:700px){
+ .oc-photo-note{bottom:31px;right:9px}
+ .oc-intro{padding-top:17px}
+ .oc-heading{border-left-width:3px;padding-left:10px;margin-bottom:14px}
+ .oc-heading h2{font-size:25px}
+ .oc-intro>p,.oc-facility p,.oc-ways p,.oc-about>p,.oc-lead,.oc-contact p{font-size:14px}
+ .oc-highlights{padding:13px 0;gap:0}
+ .oc-highlights strong{font-size:14px}
+ .oc-highlights span{font-size:10px}
+ .oc-facility,.oc-ways,.oc-guide-grid{grid-template-columns:1fr;gap:12px}
+ .oc-ways>div,.oc-about{padding:13px}
+ .oc-ways h3{font-size:16px}
+ .oc-list,.oc-flow p{font-size:13px}
+ .oc-contact{margin-top:40px;padding:22px 14px}
+ .oc-contact h2{font-size:21px}
+}
+@media(max-width:350px){.oc-highlights strong{font-size:13px}.oc-highlights span{font-size:9px}}
+
+
+/* v17.1 — friendly wellness introduction; safety remains easy to find. */
+.oxygen-page .oc-hero .dr-hero-shade{background:linear-gradient(90deg,#24324c9c,#26334c44 58%,#26334c10)}
+.oc-benefit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 18px}
+.oc-benefit-grid article{padding:19px 16px;border-top:3px solid var(--service-color);background:#fffdf9;border-bottom:1px solid var(--service-line)}
+.oc-benefit-grid h3,.oc-about h3{font-size:19px;line-height:1.5;color:var(--service-deep);margin-bottom:7px}
+.oc-benefit-grid p{font-size:14px;line-height:1.8}
+.oc-source{display:inline-block;color:var(--service-deep);font-size:11px;text-decoration:underline;text-underline-offset:3px;margin-top:8px}
+.oxygen-page .oc-details .oc-important{border-left:3px solid var(--service-deep)}
+@media(max-width:700px){
+ .oc-benefit-grid{grid-template-columns:1fr;gap:10px}
+ .oc-benefit-grid article{padding:13px 14px;border-top:0;border-left:3px solid var(--service-color)}
+ .oc-benefit-grid h3,.oc-about h3{font-size:17px}
+ .oc-benefit-grid p{font-size:13px}
+}
+
+
+/* v17.2 — photograph-led wellness cards and a dedicated facility image. */
+.oc-benefit-grid article{padding:0;overflow:hidden;border-top:0;border-bottom:1px solid var(--service-line)}
+.oc-card-photo,.oc-cabin-photo{position:relative;margin:0;aspect-ratio:2/1;overflow:hidden;background:var(--service-light)}
+.oc-card-photo img,.oc-cabin-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.oc-card-photo figcaption,.oc-cabin-photo figcaption{position:absolute;right:0;bottom:0;background:#26334cd9;color:white;padding:2px 6px;font-size:10px;line-height:1.5}
+.oc-card-copy{padding:14px 15px 16px;border-top:3px solid var(--service-color)}
+.oc-cabin-photo{border-radius:6px}
+.oc-facility{align-items:center}
+@media(max-width:700px){
+ .oc-benefit-grid article{border-left:0;padding:0}
+ .oc-card-copy{padding:12px 13px 14px}
+ .oc-card-photo{aspect-ratio:2/1}
+ .oc-cabin-photo{aspect-ratio:2/1}
+}
+
+
+/* v17.3 — warm cabin photographs, blue service accent */
+.oxygen-page .oc-hero{background:#66544b}
+.oxygen-page .oc-hero .dr-hero-photo{object-position:62% 51%}
+.oxygen-page .oc-hero .dr-hero-shade{background:linear-gradient(90deg,rgba(53,40,34,.82) 0%,rgba(53,40,34,.46) 42%,rgba(53,40,34,.03) 83%)}
+.oxygen-page .oc-photo-note{background:#40332dcc}
+.oxygen-page .dr-shortcuts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.oc-facility{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px}
+.oc-cabin-photo{aspect-ratio:3/2;border-radius:4px}
+.oc-facility-copy h3{color:var(--dr-ink)}
+.oc-card-photo img{object-position:center}
+.oc-about{margin-top:22px}
+@media(max-width:700px){
+ .oxygen-page .oc-hero .dr-hero-photo{object-position:67% 50%}
+ .oxygen-page .oc-hero .dr-hero-shade{background:linear-gradient(0deg,rgba(53,40,34,.85),rgba(53,40,34,.36) 39%,transparent 76%)}
+ .oxygen-page .dr-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .oc-facility{grid-template-columns:1fr;gap:16px}
+ .oc-cabin-photo{aspect-ratio:3/2}
+ .oc-card-photo{aspect-ratio:2/1}
+ .oc-photo-note{font-size:9px}
+}
+@media(max-width:700px){
+ .oxygen-page .oc-photo-note{top:12px;bottom:auto;left:12px;right:auto}
+}
